@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-25 13:44 UTC",
+ "actualizado": "2026-12-26 13:00 UTC",
  "precios": {
-  "BTC": 49620.66,
-  "SOL": 61.45,
-  "HYPE": 69.23
+  "BTC": 49260.01,
+  "SOL": 60.02,
+  "HYPE": 69.226
  },
  "cambios_7d": {
-  "BTC": 0.08480305577217084,
-  "SOL": 0.06443790057162668,
-  "HYPE": 0.04222807677832141
+  "BTC": 0.04637860884778133,
+  "SOL": -0.004643449419568735,
+  "HYPE": 0.040116593545285184
  },
  "niveles": {
   "mm200": 68714.4721,
-  "sth": 58146.34,
-  "sth_fecha": "2026-12-18",
-  "rp": 49813.48,
-  "rp_fecha": "2026-12-18",
+  "sth": 58100.74,
+  "sth_fecha": "2026-12-19",
+  "rp": 49800.99,
+  "rp_fecha": "2026-12-19",
   "cierre_semanal": 46442.97,
   "fin_semana": "2026-12-20"
  },
@@ -23,7 +23,7 @@
   {
    "clave": "mm200",
    "nombre": "Precio / media de 200 semanas",
-   "valor": 0.7221282283561341,
+   "valor": 0.7168796978940919,
    "formato": "x",
    "color": "verde",
    "detalle": "Media de 200 semanas: 68.714 $",
@@ -33,22 +33,22 @@
   {
    "clave": "sth",
    "nombre": "Precio / coste de compradores recientes (STH)",
-   "valor": 0.8533754661084431,
+   "valor": 0.847837910498214,
    "formato": "x",
    "color": "verde",
-   "detalle": "Coste STH: 58.146 $",
+   "detalle": "Coste STH: 58.101 $",
    "fuente": "https://charts.bgeometrics.com/sth_realized_price.html",
-   "fecha": "2026-12-18"
+   "fecha": "2026-12-19"
   },
   {
    "clave": "mvrvz",
    "nombre": "MVRV Z-Score",
-   "valor": -0.1304,
+   "valor": -0.0877,
    "formato": "n2",
    "color": "verde",
    "detalle": "Dato con retraso (plan gratuito)",
    "fuente": "https://charts.bgeometrics.com/mvrv_zscore.html",
-   "fecha": "2026-12-18"
+   "fecha": "2026-12-19"
   },
   {
    "clave": "fng",
@@ -56,14 +56,14 @@
    "valor": 15,
    "formato": "n0",
    "color": "verde",
-   "detalle": "Extreme Fear · hace 7 días: 10",
+   "detalle": "Extreme Fear · hace 7 días: 12",
    "fuente": "https://alternative.me/crypto/fear-and-greed-index/",
    "fecha": null
   },
   {
    "clave": "rsi_dia",
    "nombre": "RSI diario de BTC",
-   "valor": 48.39919501297926,
+   "valor": 47.48667731437922,
    "formato": "n0",
    "color": "ambar",
    "detalle": "Informativo: no cuenta para la confluencia de suelo, que usa el RSI semanal",
@@ -73,7 +73,7 @@
   {
    "clave": "funding",
    "nombre": "Funding de BTC (anualizado, Hyperliquid)",
-   "valor": 0.061327884000000006,
+   "valor": 0.10950000000000001,
    "formato": "pct",
    "color": "ambar",
    "detalle": "Base neutral en Hyperliquid ≈ 11% anual. Muy por encima: exceso de apalancamiento comprador",
@@ -83,17 +83,17 @@
   {
    "clave": "mayer",
    "nombre": "Múltiplo de Mayer (precio / media de 200 días)",
-   "valor": 0.724374522944427,
+   "valor": 0.7197497328700402,
    "formato": "x",
    "color": "verde",
-   "detalle": "Media de 200 días: 68.501 $",
+   "detalle": "Media de 200 días: 68.440 $",
    "fuente": "https://data-api.binance.vision",
    "fecha": null
   },
   {
    "clave": "dd",
    "nombre": "Caída desde el máximo histórico",
-   "valor": -0.6068081974566804,
+   "valor": -0.6096659712869206,
    "formato": "pct",
    "color": "verde",
    "detalle": "Máximo: 126.200 $. Suelos de mercados bajistas anteriores: entre −77% y −84%",
@@ -125,7 +125,7 @@
   {
    "clave": "dom",
    "nombre": "Dominancia de BTC",
-   "valor": 0.5446475584479765,
+   "valor": 0.5531434937403799,
    "formato": "pct1",
    "color": "ambar",
    "detalle": "Contexto: si sube, el dinero se refugia en BTC y las altcoins sufren",
@@ -135,9 +135,9 @@
   {
    "clave": "solbtc",
    "nombre": "SOL frente a BTC (30 días)",
-   "valor": 0.0624510433371912,
+   "valor": 0.03912724756293651,
    "formato": "pct",
-   "color": "verde",
+   "color": "ambar",
    "detalle": "Positivo = SOL mejor que BTC; negativo = peor",
    "fuente": "https://data-api.binance.vision",
    "fecha": null
@@ -145,7 +145,7 @@
   {
    "clave": "hypebtc",
    "nombre": "HYPE frente a BTC (30 días)",
-   "valor": 0.36707845976112674,
+   "valor": 0.36748795392952793,
    "formato": "pct",
    "color": "verde",
    "detalle": "Positivo = HYPE mejor que BTC; negativo = peor",
@@ -155,17 +155,17 @@
   {
    "clave": "inghype",
    "nombre": "Ingresos de Hyperliquid (30 días vs 30 anteriores)",
-   "valor": -0.05868782193095334,
+   "valor": -0.05641433834003895,
    "formato": "pct",
    "color": "ambar",
-   "detalle": "Últimos 30 días: 83,4 M$",
+   "detalle": "Últimos 30 días: 83,6 M$",
    "fuente": "https://defillama.com/protocol/hyperliquid",
    "fecha": null
   },
   {
    "clave": "stables",
    "nombre": "Stablecoins en circulación (cambio en 30 días)",
-   "valor": -0.009986784583023933,
+   "valor": -0.008549846736519595,
    "formato": "pct",
    "color": "ambar",
    "detalle": "Total: 279 mil M$",
@@ -310,7 +310,7 @@
     "max": 70000,
     "peso": "30%",
     "estado": "por debajo",
-    "distancia": 0.37039692740886543
+    "distancia": 0.38043008923465504
    },
    {
     "tramo": "2",
@@ -318,7 +318,7 @@
     "max": 65000,
     "peso": "30%",
     "estado": "por debajo",
-    "distancia": 0.2494795514610244
+    "distancia": 0.2586274343021855
    },
    {
     "tramo": "3",
@@ -326,7 +326,7 @@
     "max": 60000,
     "peso": "25%",
     "estado": "por debajo",
-    "distancia": 0.10840927952187651
+    "distancia": 0.11652433688097097
    }
   ],
   "sol": [
@@ -337,7 +337,7 @@
     "peso": "1/3",
     "activa_con": "BTC tramo 2",
     "estado": "por debajo",
-    "distancia": 0.38323840520748575,
+    "distancia": 0.41619460179940004,
     "activado": true
    },
    {
@@ -347,7 +347,7 @@
     "peso": "1/3",
     "activa_con": "BTC tramo 3",
     "estado": "por debajo",
-    "distancia": 0.17168429617575254,
+    "distancia": 0.1996001332889037,
     "activado": true
    },
    {
@@ -370,7 +370,7 @@
     "activa_con": "BTC tramo 2",
     "no_antes_de": "2026-11-30",
     "estado": "por debajo",
-    "distancia": 0.011122345803842304,
+    "distancia": 0.011180770230838188,
     "activado": true
    },
    {
@@ -380,7 +380,7 @@
     "peso": "1/3",
     "activa_con": "BTC tramo 3",
     "estado": "por encima",
-    "distancia": -0.061100678896432226,
+    "distancia": -0.06104642764279311,
     "activado": true
    },
    {
@@ -390,7 +390,7 @@
     "peso": "1/3",
     "activa_con": "Suelo BTC (tramo 4)",
     "estado": "por encima",
-    "distancia": -0.20554672829698117,
+    "distancia": -0.2055008233900557,
     "activado": false
    }
   ],
@@ -399,14 +399,14 @@
     "tramo": "1",
     "precio": 100000,
     "peso": "30%",
-    "distancia": 1.0152895991306847,
+    "distancia": 1.0300442488744928,
     "estado": "pendiente"
    },
    {
     "tramo": "2",
     "precio": 110000,
     "peso": "30%",
-    "distancia": 1.216818559043753,
+    "distancia": 1.233048673761942,
     "estado": "pendiente"
    }
   ]
@@ -462,7 +462,7 @@
   },
   {
    "tipo": "info",
-   "texto": "Regla de tiempo: quedan 96 días hasta el 2027-03-31 para ejecutar los tramos de compra pendientes."
+   "texto": "Regla de tiempo: quedan 95 días hasta el 2027-03-31 para ejecutar los tramos de compra pendientes."
   }
  ],
  "grafico": [
@@ -820,8 +820,8 @@
    "t": "2022-12-25",
    "c": 16832,
    "mm200": 24326,
-   "sth": 18465,
-   "rp": 19894
+   "sth": null,
+   "rp": null
   },
   {
    "t": "2023-01-01",
@@ -2276,8 +2276,8 @@
    "t": "2026-12-20",
    "c": 46443,
    "mm200": 68714,
-   "sth": 58146,
-   "rp": 49813
+   "sth": 58101,
+   "rp": 49801
   }
  ],
  "capitulacion": [
@@ -2300,7 +2300,7 @@
   {
    "clave": "mvrvz_cap",
    "nombre": "MVRV Z-Score",
-   "valor": -0.1304,
+   "valor": -0.0877,
    "formato": "n2",
    "cumple": true,
    "umbral": "≤ 0 (mercado en pérdidas)"
@@ -2308,7 +2308,7 @@
   {
    "clave": "rp_cap",
    "nombre": "Precio / precio realizado",
-   "valor": 0.996129160219282,
+   "valor": 0.9891371637391145,
    "formato": "x",
    "cumple": true,
    "umbral": "≤ 1,05× (toca el coste medio de todo el mercado)"
@@ -2316,7 +2316,7 @@
   {
    "clave": "sthb_cap",
    "nombre": "Precio / coste STH frente a su banda de 90 días",
-   "valor": 0.8533754661084431,
+   "valor": 0.847837910498214,
    "formato": "x",
    "cumple": false,
    "umbral": "< 0,80× (media de 90 días menos una desviación)"
@@ -2324,7 +2324,7 @@
   {
    "clave": "mayer_cap",
    "nombre": "Múltiplo de Mayer (precio / media de 200 días)",
-   "valor": 0.724374522944427,
+   "valor": 0.7197497328700402,
    "formato": "x",
    "cumple": true,
    "umbral": "≤ 0,80×"
@@ -2342,7 +2342,7 @@
   {
    "clave": "mayer_t",
    "nombre": "Múltiplo de Mayer",
-   "valor": 0.724374522944427,
+   "valor": 0.7197497328700402,
    "formato": "x",
    "cumple": false,
    "umbral": "≥ 2,40×"
@@ -2350,7 +2350,7 @@
   {
    "clave": "pi_t",
    "nombre": "Pi Cycle (media de 111 días / 2 × media de 350 días)",
-   "valor": 0.4930007063676263,
+   "valor": 0.49186055146392277,
    "formato": "x",
    "cumple": false,
    "umbral": "≥ 1,00× (cruce)"
@@ -2358,7 +2358,7 @@
   {
    "clave": "mvrvz_t",
    "nombre": "MVRV Z-Score",
-   "valor": -0.1304,
+   "valor": -0.0877,
    "formato": "n2",
    "cumple": false,
    "umbral": "≥ 3"
@@ -2366,7 +2366,7 @@
   {
    "clave": "mm200_t",
    "nombre": "Precio / media de 200 semanas",
-   "valor": 0.7221282283561341,
+   "valor": 0.7168796978940919,
    "formato": "x",
    "cumple": false,
    "umbral": "≥ 2,00×"
@@ -2382,7 +2382,7 @@
   {
    "clave": "fund_t",
    "nombre": "Funding de BTC (anualizado)",
-   "valor": 0.061327884000000006,
+   "valor": 0.10950000000000001,
    "formato": "pct",
    "cumple": false,
    "umbral": "≥ 30 %"
@@ -2392,56 +2392,50 @@
   "btc": {
    "desplegado": 0.35719999999999996,
    "medio_eur": 55046.76395750694,
-   "medio_usd": 58899.95944831991,
+   "medio_usd": 58949.24891811536,
    "x2_eur": 110093.52791501388,
-   "precio_eur": 46374.51,
-   "resultado": -0.15754339281781282,
+   "precio_eur": 45998.96,
+   "resultado": -0.16436577388075613,
    "compras": 2
   }
  },
  "confluencia_suelo": "2026-12-04",
- "eurusd": 1.0699985832734404,
+ "eurusd": 1.0708939941250846,
  "eurusd_fuente": "implícito en BTC/USDT ÷ BTC/EUR (Binance)",
- "btc_eur": 46374.51,
+ "btc_eur": 45998.96,
  "rotacion": [
   {
    "activo": "ETH",
-   "precio": 1584.43,
-   "cambio_7d": 0.045283317609959184,
+   "precio": 1573.81,
+   "cambio_7d": 0.0062659445911470435,
    "minimo": 1243.2,
    "fecha_minimo": "2026-12-05",
-   "rebote": 0.2744771557271557,
+   "rebote": 0.2659346846846846,
    "objetivo_rebote": 1864.8000000000002,
-   "vs_btc_30d": 0.14050502449463864
+   "vs_btc_30d": 0.1452985236261637
   },
   {
    "activo": "LINK",
-   "precio": 7.899,
-   "cambio_7d": 0.007654037504783773,
+   "precio": 7.808,
+   "cambio_7d": -0.01264542235710675,
    "minimo": 6.71,
    "fecha_minimo": "2026-12-16",
-   "rebote": 0.17719821162444105,
+   "rebote": 0.16363636363636358,
    "objetivo_rebote": 10.065,
-   "vs_btc_30d": 0.06273996204136512
+   "vs_btc_30d": 0.03490382695499972
   },
   {
    "activo": "XRP",
-   "precio": 0.8156,
-   "cambio_7d": 0.05825872583365754,
+   "precio": 0.8038,
+   "cambio_7d": 0.01285282258064524,
    "minimo": 0.6461,
    "fecha_minimo": "2026-12-04",
-   "rebote": 0.26234329051230465,
+   "rebote": 0.2440798637981736,
    "objetivo_rebote": 0.96915,
-   "vs_btc_30d": 0.059526913423717964
+   "vs_btc_30d": 0.047327688598661766
   }
  ],
  "diario_btc": [
-  [
-   "2025-11-21",
-   87499,
-   80600,
-   85129
-  ],
   [
    "2025-11-22",
    85620,
@@ -4834,7 +4828,13 @@
    "2026-12-25",
    50705,
    49100,
-   49621
+   49907
+  ],
+  [
+   "2026-12-26",
+   50143,
+   48688,
+   49260
   ]
  ],
  "historial": [
@@ -5038,13 +5038,13 @@
   {
    "semana": "2026-12-20",
    "btc": 46442.97,
-   "sol": 61.45,
-   "hype": 69.23,
+   "sol": 60.02,
+   "hype": 69.226,
    "mm200": 68714.4721,
-   "sth": 58146.34,
-   "mvrvz": -0.1304,
+   "sth": 58100.74,
+   "mvrvz": -0.0877,
    "fng": 15,
-   "dom": 54.46475584479765,
+   "dom": 55.31434937403799,
    "colores": {
     "mm200": "verde",
     "sth": "verde",
@@ -5057,7 +5057,7 @@
     "liquidez": "ambar",
     "m2": "verde",
     "dom": "ambar",
-    "solbtc": "verde",
+    "solbtc": "ambar",
     "hypebtc": "verde",
     "inghype": "ambar",
     "stables": "ambar",
